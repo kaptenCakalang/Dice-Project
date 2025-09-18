@@ -1,0 +1,55 @@
+.container {
+  width: 70%;
+  margin: auto;
+  text-align: center;
+}
+
+.dice {
+  text-align: center;
+  display: inline-block;
+
+}
+
+body {
+  background-color: #393E46;
+}
+
+h1 {
+  margin: 30px;
+  font-family: "Montserrat", sans-serif;
+  text-shadow: 5px 0 #232931;
+  font-size: 5rem;
+  color: #4ECCA3;
+}
+
+p {
+  font-size: 2rem;
+  color: #4ECCA3;
+  font-family: "Montserrat", cursive;
+}
+
+img {
+  width: 60%;
+}
+
+.players {
+  display: flex;
+  justify-content: center; /* center horizontally */
+  gap: 50px; /* space between the two dice */
+  margin: 20px 0;
+}
+
+.players div {
+  text-align: j;
+}
+
+.roll {
+  background-color: #4ECCA3;
+  border: none;
+  padding: 15px 30px;
+  font-size: 1.5rem;
+  color: white;
+  border-radius: 10px;
+  box-shadow: 5px 5px 0 #232931;
+  cursor: pointer;
+}
